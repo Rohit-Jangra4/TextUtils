@@ -18,7 +18,7 @@ I created this project to improve my understanding of Python, Django, HTML, CSS,
 - Django
 - HTML
 - CSS
-- Bootstrap (if used)
+- Bootstrap Used
 
 ## Project Structure
 
