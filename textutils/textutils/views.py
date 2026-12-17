@@ -50,7 +50,7 @@ def analyze(request):
 
     if removepunc == 'on':
 
-        punctuation = '''!()-[]{};:'"\,<>./?@#$%^&*_~'''
+        punctuation = '''!()-[]{};:'",<>./?@#$%^&*_~'''
 
         analyzed = ""
 
